@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img">
+  <title>AutoToolbox 文件整理示意图</title>
+  <rect width="1000" height="280" rx="23" fill="#10263d"/>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif" fill="#f5fbff">
+    <g stroke="#10263d" stroke-width="3">
+      <path d="M43 96l51-23 51 23-51 23z" fill="#358da5"/>
+      <path d="M43 77l51-23 51 23-51 23z" fill="#45b9bc"/>
+      <path d="M43 58l51-23 51 23-51 23z" fill="#69ebd2"/>
+    </g>
+    <text x="48" y="181" font-size="43" font-weight="bold">AutoToolbox</text>
+    <text x="50" y="225" font-size="21" fill="#9cbcce">Python  /  本地文件整理</text>
+    <rect x="403" y="34" width="552" height="212" rx="14" fill="#19364e"/>
+    <path d="M429 105H925M429 176H925" stroke="#34516b"/>
+    <g font-size="21" fill="#7ef2d7" font-weight="bold">
+      <text x="436" y="78">文件分类</text>
+      <text x="436" y="149">批量改名</text>
+      <text x="436" y="220">重复检查</text>
+    </g>
+    <g font-size="21">
+      <text x="596" y="78">表格 / 02_电机读数.csv</text>
+      <text x="596" y="149">电工实验_002.csv</text>
+      <text x="596" y="220">7 个文件，发现 1 组重复笔记</text>
+    </g>
+  </g>
+</svg>
