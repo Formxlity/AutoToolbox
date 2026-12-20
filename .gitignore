@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.env
+*.spec
+*.exe
+build/
+dist/
+AutoToolbox_*/
